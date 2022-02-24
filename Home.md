@@ -4,7 +4,7 @@ O público alvo do sistema será pessoas físicas ou empresas que queiram contra
 ## Equipe
 ### Enzo de Campos Tatiyama - Desenvolvedor de software sênior
 ### Gabriel Luiz Pires Sabino - Arquiteto de software
-### Nicolas Moretti Trevizam - Jovem APRENDIZ
+### Nicolas Moretti Trevizam - Jovem # APRENDIZ
 ### Rafael Henrique Polizelo Sabugari - Desenvolvedor salesforce
 
 ## Atividades de Negócios
