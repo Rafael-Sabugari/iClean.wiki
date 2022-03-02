@@ -21,5 +21,6 @@ O público alvo do sistema será pessoas físicas ou empresas que queiram contra
 
 ## Fluxograma do Sistema
 ![ProjetoEngenhariaDeSoftware drawio (2)](https://user-images.githubusercontent.com/91262894/156384693-22d679b3-db76-4bb1-944c-4efe641bb93e.png)
+![ProjetoEngenhariaDeSoftware](https://user-images.githubusercontent.com/91262894/156385013-3449c384-06d6-445c-973e-50b575840ee6.jpg)
 
 
