@@ -20,5 +20,6 @@ O público alvo do sistema será pessoas físicas ou empresas que queiram contra
 * Enviar e-mails com comprovantes do serviço.
 
 ## Fluxograma do Sistema
-![ProjetoEngenhariaDeSoftware drawio (1)](https://user-images.githubusercontent.com/91262894/156384551-3b1be8f7-9b61-4da8-a28f-bb8f4706e639.png)
+![ProjetoEngenhariaDeSoftware drawio (2)](https://user-images.githubusercontent.com/91262894/156384693-22d679b3-db76-4bb1-944c-4efe641bb93e.png)
+
 
