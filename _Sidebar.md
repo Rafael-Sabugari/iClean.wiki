@@ -5,3 +5,5 @@
 * [Descrição](https://github.com/Rafael-Sabugari/iClean/wiki/Descri%C3%A7%C3%A3o)
 
 * [Equipe](https://github.com/Rafael-Sabugari/iClean/wiki/Equipe)
+
+* [Fluxogram do Sistema](https://github.com/Rafael-Sabugari/iClean/wiki/Fluxograma-do-Sistema)
