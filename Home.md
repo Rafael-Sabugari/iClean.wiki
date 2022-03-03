@@ -1,11 +1,6 @@
 
 ![LogoSample_ByTailorBrands](https://user-images.githubusercontent.com/91262894/156664656-722b4743-dac6-4f2d-8ba8-5878dd41cbc8.jpg)
 
-## Equipe
-Enzo de Campos Tatiyama - Desenvolvedor de software sênior
-Gabriel Luiz Pires Sabino - Arquiteto de software
-Nicolas Moretti Trevizam - Estagiário (quase efetivo)
-Rafael Henrique Polizelo Sabugari - Desenvolvedor salesforce
 
 ## Atividades de Negócios
 * Registro de prestadores de serviço.
