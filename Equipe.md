@@ -16,4 +16,4 @@
 **Rafael Henrique Polizelo Sabugari - Desenvolvedor Salesforce**
 
     Estudante de Ciência da computação, cursando o 5º na FEI. Formado em desenvolvimento de sistemas,
-    com certificados em salesforce, com 3 anos de experiência na área. 
+    com certificados em Salesforce, com 3 anos de experiência na área. 
