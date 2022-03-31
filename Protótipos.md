@@ -17,7 +17,7 @@ Após ser realizado o serviço e ser escolhido a forma de pagamento igual a pix,
 
 Após o serviço e o pagamento serem realizados, essas telas de avaliação irão aparecer:
 
-![image](https://user-images.githubusercontent.com/91262894/161160637-bf28faa0-ac12-4e05-84df-9d71e73520d8.png)
+![image](https://user-images.githubusercontent.com/91262894/161164387-1decb759-7a46-4ff8-a9f6-f54780fec0f5.png)
  
 
 
