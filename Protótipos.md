@@ -3,7 +3,7 @@ Feito por Nicolas Moretti Trevizam
 
 Tela de Início do Aplicativo:
 
-![image](https://user-images.githubusercontent.com/99926032/161162540-61e5d886-88c2-45b6-8dcd-ecba53af3d3b.png)
+![image](https://user-images.githubusercontent.com/99926032/161162923-30acef27-617b-4d11-aca1-9d1d5f6cf988.png)
 
 
 Feito por Rafael H. P. Sabugari      
