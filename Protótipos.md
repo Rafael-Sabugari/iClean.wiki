@@ -11,7 +11,7 @@ Após ser realizado o serviço e ser escolhido a forma de pagamento igual a cart
 
 Após ser realizado o serviço e ser escolhido a forma de pagamento igual a pix, essas tela irá aparecer:
 
-![image](https://user-images.githubusercontent.com/91262894/161160470-f25035bb-f48f-4157-9d7e-6e94e8978028.png)
+![image](https://user-images.githubusercontent.com/91262894/161164339-b69a4079-52c2-4f8c-be19-f5431f4833f8.png)
 
 * Avaliação
 
