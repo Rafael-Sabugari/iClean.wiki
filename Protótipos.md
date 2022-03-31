@@ -1,21 +1,13 @@
-Feito por Nicolas Moretti Trevizam
-* Cadastro
-
-Tela de Início do Aplicativo:
-
-![image](https://user-images.githubusercontent.com/99926032/161162923-30acef27-617b-4d11-aca1-9d1d5f6cf988.png)
-
-
 Feito por Rafael H. P. Sabugari      
 * Pagamento
 
 Tela de cadastramento de cartão:
 
-![image](https://user-images.githubusercontent.com/91262894/161159973-6c0d3e27-045a-430c-981b-0c05382f6cc6.png)
+![image](https://user-images.githubusercontent.com/91262894/161164234-26338ccf-bf16-4d18-9a2c-e8ccb7118b6e.png)
 
 Após ser realizado o serviço e ser escolhido a forma de pagamento igual a cartão ou cash, essas tela irá aparecer:
 
-![image](https://user-images.githubusercontent.com/91262894/161160293-7386776d-7127-4d9c-9377-85c3bb729bfb.png)
+![image](https://user-images.githubusercontent.com/91262894/161164124-516f68a1-edba-4802-8dff-b0babe5462ee.png)
 
 Após ser realizado o serviço e ser escolhido a forma de pagamento igual a pix, essas tela irá aparecer:
 
