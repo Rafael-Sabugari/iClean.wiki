@@ -1,5 +1,4 @@
 Feito por Rafael H. P. Sabugari      
-# teste
 * Pagamento
 
 Tela de cadastramento de cartão:
