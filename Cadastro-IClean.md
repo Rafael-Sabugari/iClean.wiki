@@ -18,7 +18,7 @@ Caso o cliente/prestador de serviço já tenha uma conta ele irá ser conectado 
 Se quem estiver usando o aplicativo escolher a aba de cliente, será direcionado para o cadastro do cliente:
 
 ![image](https://user-images.githubusercontent.com/99926032/161167126-86f66354-f02f-4b5a-bacc-d3300e8a288f.png) 
-********************![image](https://user-images.githubusercontent.com/99926032/161169147-3eb36905-8efa-45ec-ad37-e1e5eb445437.png)
+![image](https://user-images.githubusercontent.com/99926032/161169147-3eb36905-8efa-45ec-ad37-e1e5eb445437.png)
 
 
 Se quem estiver usando o aplicativo escolher a aba de terceiros, será direcionado para o cadastro de um autônomo:
