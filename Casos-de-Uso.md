@@ -4,11 +4,7 @@
 
 Atores:
 * Cliente: empresa ou pessoa que estaria solicitando o serviço de limpeza pelo app do IClean.
-* 
-
-Casos de uso:
-Prestador: pessoa ou empresa que prestaria o serviço solicitado em seu perfil do app.
-
+* Prestador: pessoa ou empresa que prestaria o serviço solicitado em seu perfil do app.
 
 Casos de uso:
 * IC001 - Solicitar serviço: Funcionalidade que o cliente solicita o serviço desejado.
