@@ -13,4 +13,4 @@
 [Cadastro](https://github.com/Rafael-Sabugari/iClean/wiki/Prot%C3%B3tipo-Cadastro) |
 [Acompanhamento dos prestadores](https://github.com/Rafael-Sabugari/iClean/wiki/Prot%C3%B3tipo-Acompanhamento-de-Prestadores)
 
-[Diagrama de uso](#)
+[Diagrama de uso](https://github.com/Rafael-Sabugari/iClean/wiki/Casos-de-Uso)
