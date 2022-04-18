@@ -14,3 +14,5 @@
 [Acompanhamento dos prestadores](https://github.com/Rafael-Sabugari/iClean/wiki/Prot%C3%B3tipo-Acompanhamento-de-Prestadores)
 
 [Diagrama de uso](https://github.com/Rafael-Sabugari/iClean/wiki/Casos-de-Uso)
+
+Especificações: [Especificação | IC001 Solicitar serviço](https://github.com/Rafael-Sabugari/iClean/wiki/Especifica%C3%A7%C3%A3o-%7C-IC001-Solicitar-servi%C3%A7o), [Especificação | IC002 Avaliar serviço](https://github.com/Rafael-Sabugari/iClean/wiki/Especifica%C3%A7%C3%A3o-%7C-IC002-Avaliar-servi%C3%A7o)
