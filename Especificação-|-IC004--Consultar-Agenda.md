@@ -6,7 +6,7 @@ Especificação feita por **Enzo de Campos Tatiyama**
 | Atores | Principal: Cliente |
 | Sumário | Consultar Agenda |
 | Complexidade | Baixa |
-| Pré-Condições | O cliente deve terá avaliações pendentes |
-| Pós-Condições | O sistema deve armazenar as informações da avaliação |
-| Ponto de Inclusão | Ter finalizado o serviço |
+| Pré-Condições | O cliente deve estar logado |
+| Pós-Condições | O sistema deve armazenar as informações do agendamento |
+| Ponto de Inclusão | Ter recebido uma solicitação de serviço |
 | Ponto de Extensão | Não há |
