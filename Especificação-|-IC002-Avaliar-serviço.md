@@ -6,8 +6,8 @@ Especificação feita por **Rafael Henrique Polizelo Sabugari**
 | Atores | Principal: Cliente |
 | Sumário | Realizar a avaliação de um serviço |
 | Complexidade | Baixa |
-| Pré-Condições | O cliente deve terá avaliações pendentes |
-| Pós-Condições | O sistema deve armazenar as informações da avaliação |
+| Pré-Condições | O cliente terá avaliações pendentes |
+| Pós-Condições | O sistema deve armazena as informações da avaliação |
 | Ponto de Inclusão | Ter finalizado o serviço |
 | Ponto de Extensão | Não há |
 
