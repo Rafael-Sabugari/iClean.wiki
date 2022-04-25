@@ -15,5 +15,5 @@ Especificação feita por **Nicolas Moretti Trevizam**
 | --- |
 |1 - Antes do serviço o cliente deve escolher a forma de pagamento|
 |2 - O prestador realiza o serviço|
-|3 - A plataforma avalia se o serviço foi pago e confirma o pagamento| 
-|4 - O cliente é direcionado para a avaliação|
+|3 - O sistema avalia se o serviço foi pago e confirma o pagamento| 
+|4 - O cliente e o prestador são direcionados para a avaliação|
