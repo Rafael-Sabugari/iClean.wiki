@@ -17,4 +17,4 @@
 
 :clipboard: Especificações: [Especificação | IC001 Solicitar serviço](https://github.com/Rafael-Sabugari/iClean/wiki/Especifica%C3%A7%C3%A3o-%7C-IC001-Solicitar-servi%C3%A7o), [Especificação | IC002 Avaliar serviço](https://github.com/Rafael-Sabugari/iClean/wiki/Especifica%C3%A7%C3%A3o-%7C-IC002-Avaliar-servi%C3%A7o),[Especificação | IC003 Pagar serviço](https://github.com/Rafael-Sabugari/iClean/wiki/Especifica%C3%A7%C3%A3o-%7C-IC003---Pagar-servi%C3%A7o), [Especificação | IC004 Consultar agenda](https://github.com/Rafael-Sabugari/iClean/wiki/Especifica%C3%A7%C3%A3o-%7C-IC004--Consultar-Agenda), [Especificação | IC005 Armazenar serviço](https://github.com/Rafael-Sabugari/iClean/wiki/Especifica%C3%A7%C3%A3o-%7C-IC005---Armazenar-servi%C3%A7o),[Especificação | IC006 Avaliar cliente](https://github.com/Rafael-Sabugari/iClean/wiki/Especifica%C3%A7%C3%A3o-%7C-IC006-Avaliar-cliente)
 
-:chart_with_upwards_trend:[Diagrama de Domínio](https://github.com/Rafael-Sabugari/iClean/wiki/Diagrama-de-Dom%C3%ADnio)
+:chart_with_upwards_trend: [Diagrama de Domínio](https://github.com/Rafael-Sabugari/iClean/wiki/Diagrama-de-Dom%C3%ADnio)
