@@ -19,4 +19,4 @@
 
 :chart_with_upwards_trend: [Diagrama de Domínio](https://github.com/Rafael-Sabugari/iClean/wiki/Diagrama-de-Dom%C3%ADnio)
 
-:clipboard: Modelos de Projeto: [Pagamento](https://github.com/Rafael-Sabugari/iClean/wiki/Pagamento), [Agendamento](https://github.com/Rafael-Sabugari/iClean/wiki/Diagrama-de-Sequ%C3%AAncia---Agendamento), [Armazenamento](https://github.com/Rafael-Sabugari/iClean/wiki/Armazenamento)
+:clipboard: Modelos de Projeto: [Pagamento](https://github.com/Rafael-Sabugari/iClean/wiki/Pagamento), [Agendamento](https://github.com/Rafael-Sabugari/iClean/wiki/Diagrama-de-Sequ%C3%AAncia---Agendamento), [Armazenamento](https://github.com/Rafael-Sabugari/iClean/wiki/Armazenamento), [Cadastro](https://github.com/Rafael-Sabugari/iClean/wiki/Cadastro)
