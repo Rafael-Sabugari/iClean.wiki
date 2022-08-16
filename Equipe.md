@@ -8,7 +8,7 @@
     Estudante de ciência da computação, cursando 5º ciclo na FEI.
     10 anos de experiência em arquitetura e modelagem de software.
 
-**Nicolas Moretti Trevizam - Analista Sênior**
+**Nicolas Moretti Trevizam - Estagiário do RH**
    
     Estudante de Ciência da Computação, cursando 5° ciclo na FEI.
     5 anos de experiência em Customização de Plataformas Automatizadas e Suporte ao Cliente.
