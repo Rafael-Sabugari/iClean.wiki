@@ -1,5 +1,8 @@
 UML:
 * [...]
+* [...]
+* [...]
+* [...]
 
 :house_with_garden: [Home](https://github.com/Rafael-Sabugari/iClean/wiki)
 
