@@ -14,7 +14,7 @@
 * [Cadastro](https://github.com/Rafael-Sabugari/iClean/wiki/Prot%C3%B3tipo-Cadastro)
 * [Acompanhamento dos prestadores](https://github.com/Rafael-Sabugari/iClean/wiki/Prot%C3%B3tipo-Acompanhamento-de-Prestadores)
 
-:chart_with_upwards_trend: [Diagrama de caso de uso](https://github.com/Rafael-Sabugari/iClean/wiki/Casos-de-Uso)
+:chart_with_upwards_trend: [Diagrama de Caso de Uso](https://github.com/Rafael-Sabugari/iClean/wiki/Casos-de-Uso)
 
 :clipboard: Especificações: 
 * [Especificação | IC001 Solicitar serviço](https://github.com/Rafael-Sabugari/iClean/wiki/Especifica%C3%A7%C3%A3o-%7C-IC001-Solicitar-servi%C3%A7o)
