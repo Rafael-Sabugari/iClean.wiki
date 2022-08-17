@@ -1,8 +1,6 @@
 UML:
-* [...]
-* [...]
-* [...]
-* [...]
+* :chart_with_upwards_trend: [Caso de Uso](https://github.com/Rafael-Sabugari/iClean/wiki/Casos-de-Uso)
+
 
 :house_with_garden: [Home](https://github.com/Rafael-Sabugari/iClean/wiki)
 
