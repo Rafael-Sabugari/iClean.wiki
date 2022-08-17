@@ -10,7 +10,7 @@ Casos de uso:
 * IC001 - Solicitar serviço: Funcionalidade que o cliente solicita o serviço desejado.
 * IC002 - Avaliar serviço: Funcionalidade que consiste em: logo após o serviço ser prestado, o cliente avalia o serviço.
 * IC003 - Pagar serviço: Funcionalidade que o cliente realiza após o serviço ser prestado.
-* IC004 - Consultar agenda: Funcionalidade que mostra se há disponibilidade de agendamento.
+* IC004 - Agendar: Funcionalidade que mostra se há disponibilidade de agendamento.
 * IC005 - Armazenar serviço: Funcionalidade que permite: logo após passar o pagamento e feedback seria arquivado os detalhes do serviço.
 * IC006 - Avaliar cliente: Funcionalidade que consiste em: logo após o serviço ser prestado, o prestador avalia o cliente.
 
