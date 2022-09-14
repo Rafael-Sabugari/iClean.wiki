@@ -10,4 +10,9 @@
 
 ![image](https://user-images.githubusercontent.com/91262894/190278950-409ddd93-a7a1-4bdc-8d4e-120698fc0ef9.png)
 
+**Caso de uso: Cancelar agendamento**
+
+![image](https://user-images.githubusercontent.com/91262894/190280151-8636eac4-15cb-46ed-9373-cbad4ba9aea2.png)
+
+
 
