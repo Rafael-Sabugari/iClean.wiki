@@ -1,6 +1,6 @@
 | UML |
 | --- |
-| :chart_with_upwards_trend: [Caso de Uso](https://github.com/Rafael-Sabugari/iClean/wiki/Caso-de-Uso)|
+| :chart_with_upwards_trend: [Casos de Uso](https://github.com/Rafael-Sabugari/iClean/wiki/Caso-de-Uso)|
 |  :chart_with_upwards_trend: [Diagrama de Classe](https://github.com/Rafael-Sabugari/iClean/wiki/Diagrama-de-Classe)|
 |  :chart_with_upwards_trend: [Diagrama de Sequência](https://github.com/Rafael-Sabugari/iClean/wiki/Diagrama-de-sequ%C3%AAncia)|
 
