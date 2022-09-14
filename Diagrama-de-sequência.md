@@ -6,3 +6,8 @@
 
 ![image](https://user-images.githubusercontent.com/91262894/190276909-ccf8a5ce-012d-43d6-bf91-f9ce02b07d47.png)
 
+**Caso de uso: Agendar**
+
+![image](https://user-images.githubusercontent.com/91262894/190278950-409ddd93-a7a1-4bdc-8d4e-120698fc0ef9.png)
+
+
