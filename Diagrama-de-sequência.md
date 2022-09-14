@@ -4,7 +4,7 @@
 
 **Caso de uso: Pagar Serviço**
 
-![image](https://user-images.githubusercontent.com/91262894/190276909-ccf8a5ce-012d-43d6-bf91-f9ce02b07d47.png)
+![image](https://user-images.githubusercontent.com/91262894/190280459-3cc0e7c7-013b-45fa-82d1-27e6b6a7dd83.png)
 
 **Caso de uso: Agendar**
 
