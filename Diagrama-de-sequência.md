@@ -12,7 +12,7 @@ Gabriel Luiz Pires Sabino R.A.: 22.220.008-1
 
 **Caso de uso: Pagar Serviço**
 
-![image](https://user-images.githubusercontent.com/91262894/190280459-3cc0e7c7-013b-45fa-82d1-27e6b6a7dd83.png)
+![image](https://user-images.githubusercontent.com/77353347/191280286-a813051f-f66c-48e1-89a9-696e1a18349b.png)
 
 **Caso de uso: Agendar**
 
