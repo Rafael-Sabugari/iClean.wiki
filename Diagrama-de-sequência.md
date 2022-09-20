@@ -14,5 +14,8 @@
 
 ![image](https://user-images.githubusercontent.com/91262894/190280151-8636eac4-15cb-46ed-9373-cbad4ba9aea2.png)
 
+**Caso de uso: Avaliação**
+
+![image](https://user-images.githubusercontent.com/77353347/191264629-0c203e54-5b72-4930-a677-9b68c695e3e5.png)
 
 
