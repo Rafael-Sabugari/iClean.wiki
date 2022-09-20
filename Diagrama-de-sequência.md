@@ -16,7 +16,7 @@ Gabriel Luiz Pires Sabino R.A.: 22.220.008-1
 
 **Caso de uso: Agendar**
 
-![image](https://user-images.githubusercontent.com/91262894/190278950-409ddd93-a7a1-4bdc-8d4e-120698fc0ef9.png)
+![image](https://user-images.githubusercontent.com/77353347/191281901-2ed32114-08bb-481c-bed2-a625c3029046.png)
 
 **Caso de uso: Cancelar Agendamento**
 
