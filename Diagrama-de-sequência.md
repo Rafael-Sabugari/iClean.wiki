@@ -28,7 +28,7 @@ Gabriel Luiz Pires Sabino R.A.: 22.220.008-1
 
 **Caso de uso: Autenticar Pagamento**
 
-![image](https://user-images.githubusercontent.com/77353347/191269216-47abc959-1ddc-42c6-a83f-42144576a6dd.png)
+![image](https://user-images.githubusercontent.com/91262894/191621678-9577c3dd-8cc0-431c-be18-2279e82060c8.png)
 
 **Caso de uso: Consultar Cash**
 
