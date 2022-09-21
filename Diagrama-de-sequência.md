@@ -12,11 +12,11 @@ Gabriel Luiz Pires Sabino R.A.: 22.220.008-1
 
 **Caso de uso: Pagar Serviço**
 
-![image](https://user-images.githubusercontent.com/77353347/191280286-a813051f-f66c-48e1-89a9-696e1a18349b.png)
+![image](https://user-images.githubusercontent.com/91262894/191622405-d0f0c2e4-65fe-4349-b2ac-da2b8645cb66.png)
 
 **Caso de uso: Agendar**
 
-![image](https://user-images.githubusercontent.com/77353347/191281901-2ed32114-08bb-481c-bed2-a625c3029046.png)
+![image](https://user-images.githubusercontent.com/91262894/191622250-4fea43fc-abf3-4f61-9d95-1447087d1087.png)
 
 **Caso de uso: Cancelar Agendamento**
 
@@ -32,5 +32,5 @@ Gabriel Luiz Pires Sabino R.A.: 22.220.008-1
 
 **Caso de uso: Consultar Cash**
 
-![image](https://user-images.githubusercontent.com/77353347/191283522-0c3976a3-5c50-454e-88dd-994e2f8027e7.png)
+![image](https://user-images.githubusercontent.com/91262894/191621961-059b068a-7b23-4e95-b5c9-e8951673fe14.png)
 
