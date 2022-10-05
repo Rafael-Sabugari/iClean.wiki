@@ -4,6 +4,8 @@
 |  :chart_with_upwards_trend: [Diagrama de Classe](https://github.com/Rafael-Sabugari/iClean/wiki/Diagrama-de-Classe)|
 |  :chart_with_upwards_trend: [Diagrama de Sequência](https://github.com/Rafael-Sabugari/iClean/wiki/Diagrama-de-sequ%C3%AAncia)|
 |  :chart_with_upwards_trend: [Diagrama de Estados](https://github.com/Rafael-Sabugari/iClean/wiki/Diagrama-de-Estados)|
+|  :chart_with_upwards_trend: [Diagrama de Atividades](https://github.com/Rafael-Sabugari/iClean/wiki/Diagrama-de-atividades)|
+
 
 
 :house_with_garden: [Home](https://github.com/Rafael-Sabugari/iClean/wiki)
