@@ -22,4 +22,7 @@ Gabriel Luiz Pires Sabino R.A.: 22.220.008-1
 
 ![Cliente](https://user-images.githubusercontent.com/99926032/192906801-9f57d96d-0421-458c-9ee0-6b706f49a8d3.png)
 
+**Avaliação**
+![Avaliacao](https://user-images.githubusercontent.com/76824017/193952820-b2b0f999-bc74-4091-a119-794dd15af6b7.png)
+
 
