@@ -8,4 +8,8 @@ Gabriel Luiz Pires Sabino R.A.: 22.220.008-1
 
 **Pagamento**
 
-![Diagrama sem nome](https://user-images.githubusercontent.com/91262894/194178156-f07c14c8-0ffa-45ef-93b2-8e0264c4d38f.jpg)
+![Pagamento](https://user-images.githubusercontent.com/91262894/194178156-f07c14c8-0ffa-45ef-93b2-8e0264c4d38f.jpg)
+
+**Solicitar serviço**
+
+![SolicitarServico](https://user-images.githubusercontent.com/91262894/194178843-e70c164e-f328-41f4-9a3a-74b64ba916df.jpg)
