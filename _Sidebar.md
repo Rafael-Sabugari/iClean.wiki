@@ -5,6 +5,10 @@
 |  :chart_with_upwards_trend: [Diagrama de Sequência](https://github.com/Rafael-Sabugari/iClean/wiki/Diagrama-de-sequ%C3%AAncia)|
 |  :chart_with_upwards_trend: [Diagrama de Estados](https://github.com/Rafael-Sabugari/iClean/wiki/Diagrama-de-Estados)|
 |  :chart_with_upwards_trend: [Diagrama de Atividades](https://github.com/Rafael-Sabugari/iClean/wiki/Diagrama-de-atividades)|
+|  :chart_with_upwards_trend: [Diagrama de Componentes](https://github.com/Rafael-Sabugari/iClean/wiki/Diagrama-de-atividades)|
+|  :chart_with_upwards_trend: [Diagrama de Implatação](https://github.com/Rafael-Sabugari/iClean/wiki/Diagrama-de-atividades)|
+
+
 
 
 
