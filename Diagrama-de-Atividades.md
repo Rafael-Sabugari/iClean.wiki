@@ -16,4 +16,4 @@ Gabriel Luiz Pires Sabino R.A.: 22.220.008-1
 
 **Sistema**
 
-![Diagrama sem nome (2)](https://user-images.githubusercontent.com/91262894/194179787-f5cc9870-24fd-49d7-8bf0-40f16b9a94f0.jpg)
+![Sistema](https://user-images.githubusercontent.com/91262894/196554893-f3c43f45-fdd3-4b56-b714-736df87e6981.png)
